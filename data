@@ -9,8 +9,7 @@ This project focuses on analyzing customer data to identify churn behavior and s
 ## 🛠️ Tools & Technologies
 - Python (Pandas, NumPy, Scikit-learn)  
 - Machine Learning Algorithms  
-- Data Visualization  
-- Jupyter Notebook  
+- Data Visualization   
 
 ## 📊 Key Steps
 1. Data Cleaning & Preprocessing  
@@ -30,6 +29,3 @@ This project focuses on analyzing customer data to identify churn behavior and s
 - Segmented customers into distinct risk categories  
 - Highlighted high-risk customers for targeted retention strategies  
 
----
-
-## 📁 Project Structure
