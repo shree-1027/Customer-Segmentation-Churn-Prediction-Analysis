@@ -1,0 +1,35 @@
+## 📌 Project Overview
+This project focuses on analyzing customer data to identify churn behavior and segment customers based on risk levels. Machine learning models and clustering techniques were used to generate actionable business insights.
+
+## 🎯 Objectives
+- Predict customer churn using classification models  
+- Segment customers into different groups based on behavior  
+- Identify high-risk customers for retention strategies  
+
+## 🛠️ Tools & Technologies
+- Python (Pandas, NumPy, Scikit-learn)  
+- Machine Learning Algorithms  
+- Data Visualization  
+- Jupyter Notebook  
+
+## 📊 Key Steps
+1. Data Cleaning & Preprocessing  
+2. Exploratory Data Analysis (EDA)  
+3. Feature Engineering  
+4. Model Building:
+   - Logistic Regression  
+   - Random Forest  
+   - K-Nearest Neighbors (KNN)  
+   - Naive Bayes  
+5. Model Evaluation  
+6. Customer Segmentation:
+   - K-Means Clustering  
+
+## 📈 Results & Insights
+- Identified key factors influencing customer churn  
+- Segmented customers into distinct risk categories  
+- Highlighted high-risk customers for targeted retention strategies  
+
+---
+
+## 📁 Project Structure
